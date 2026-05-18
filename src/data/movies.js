@@ -1,0 +1,15 @@
+export const MOVIES = [
+  { id: 1, title: "Toxic", genre: "Action", rating: "9.1", duration: "2h 45m", language: "Kannada", emoji: "🔥", color: "#1a0a00" },
+  { id: 2, title: "Pushpa 2", genre: "Action", rating: "8.7", duration: "3h 10m", language: "Telugu", emoji: "🌶️", color: "#1a0505" },
+  { id: 3, title: "Kalki 2898 AD", genre: "Sci-Fi", rating: "8.4", duration: "2h 55m", language: "Telugu", emoji: "🤖", color: "#050520" },
+  { id: 4, title: "Animal 2", genre: "Drama", rating: "8.2", duration: "2h 50m", language: "Hindi", emoji: "🐺", color: "#100510" },
+  { id: 5, title: "Jawan 2", genre: "Action", rating: "8.8", duration: "2h 40m", language: "Hindi", emoji: "💥", color: "#0a0a1a" },
+  { id: 6, title: "Stree 3", genre: "Comedy", rating: "8.5", duration: "2h 15m", language: "Hindi", emoji: "👻", color: "#0f150f" },
+  { id: 7, title: "The Kerala Story 2", genre: "Drama", rating: "7.9", duration: "2h 30m", language: "Malayalam", emoji: "🌴", color: "#081508" },
+  { id: 8, title: "Oppenheimer 2", genre: "Drama", rating: "9.0", duration: "3h 00m", language: "English", emoji: "⚛️", color: "#151010" },
+  { id: 9, title: "Vikram 2", genre: "Action", rating: "8.6", duration: "2h 45m", language: "Tamil", emoji: "⚔️", color: "#120510" },
+  { id: 10, title: "Gadar 3", genre: "Romance", rating: "7.8", duration: "2h 35m", language: "Hindi", emoji: "❤️", color: "#1a0510" },
+  { id: 11, title: "Mirzapur Season 4", genre: "Action", rating: "9.2", duration: "2h 20m", language: "Hindi", emoji: "🔫", color: "#0a0a0a" },
+  { id: 12, title: "Tumbbad 2", genre: "Horror", rating: "8.9", duration: "2h 00m", language: "Hindi", emoji: "👁️", color: "#100a00" },
+  { id: 13, title: "Lo Naveena", genre: "Comedy", rating: "8.9", duration: "2h 00m", language: "Kannada", emoji: "🤣", color: "#100a00" },
+];
